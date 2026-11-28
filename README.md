@@ -1,16 +1,61 @@
+```markdown
 # gig_task_manager
 
-A new Flutter project.
+An offline-first Flutter task management application built for gig workers as a WhatBytes technical assignment, using Riverpod state management, Firebase Authentication, Cloud Firestore, and local `shared_preferences` caching.
+
+## Features
+
+- **Authentication & User Profiles:** Email/password sign-in and registration via Firebase Auth with user-scoped data mapping and auth state routing (`AuthGate`).
+- **Task CRUD & Validation:** Create, edit, toggle completion, and delete tasks with title validation, priority levels (`Low`, `Medium`, `High`), and past due-date guards.
+- **Schedule Grouping & Filtering:** Automatically groups tasks into schedule sections (`Overdue`, `Today`, `Tomorrow`, `This Week`, `Later`) and supports filtering by completion status and priority.
+- **Swipe & Card Actions:** Swipe right to edit, swipe left to delete (with confirmation), or tap controls directly on each task card.
+- **Offline Caching & Sync:** Persists tasks locally with `shared_preferences` and syncs with Cloud Firestore (`users/{uid}/tasks`).
+- **First-Time Dashboard Tour:** Displays a one-time, step-by-step usage guide on the task dashboard for new users, tracked locally via `shared_preferences`.
+- **Unified Theme & Background:** Centralized theme in `lib/main.dart` paired with a shared background asset (`assets/images/app_background.png`).
+
+## Project Structure
+
+```text
+lib/
+├── main.dart
+├── models/
+├── providers/
+├── screens/
+├── services/
+└── widgets/
+assets/
+└── images/
+    └── app_background.png
+
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. **Install dependencies:**
+```bash
+flutter pub get
 
-A few resources to get you started if this is your first Flutter project:
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+2. **Configure Firebase:**
+* Ensure Firebase is initialized for your target platform (such as placing `android/app/google-services.json` for Android) and Cloud Firestore / Email-Password Auth are enabled in your Firebase project.
+
+
+3. **Run the app:**
+```bash
+flutter run
+
+```
+
+
+
+## Flutter Resources
+
+* [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+* [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* [Flutter Online Documentation](https://docs.flutter.dev/)
+
+```
+
+```
