@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743004296435",
+    "project_id": "gigtaskmanager-65cfa",
+    "storage_bucket": "gigtaskmanager-65cfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743004296435:android:7c8581ffdef311ff135386",
+        "android_client_info": {
+          "package_name": "com.vsharinee.gig_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB9s6ifhZ_N10BHSWQFBj2Mzb99F14GEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
