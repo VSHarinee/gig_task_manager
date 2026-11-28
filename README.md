@@ -27,8 +27,18 @@ assets/
 └── images/
     └── app_background.png
 
-```
 
+```
+## Versions & Dependencies
+
+- **Application Version:** `<version from pubspec.yaml, e.g., 1.0.0+1>`
+- **Flutter SDK:** `<output of flutter --version>`
+- **Dart SDK:** `<output of dart --version>`
+- **State Management:** `flutter_riverpod` (`<version from pubspec.yaml>`)
+- **Backend & Auth:** `firebase_auth`, `cloud_firestore` (`<versions from pubspec.yaml>`)
+- **Local Storage & Utilities:** `shared_preferences`, `intl`, `uuid` (`<versions from pubspec.yaml>`)
+
+To pull exact local versions before committing, run `flutter --version` and check `pubspec.yaml` in `D:\gig_task_manager`.
 ## Getting Started
 
 1. **Install dependencies:**
