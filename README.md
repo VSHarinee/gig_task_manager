@@ -25,6 +25,7 @@ lib/
 assets/
 └── images/
     └── app_background.png
+```
 ## Versions & Dependencies
 
 - **Application Version:** `<version from pubspec.yaml, e.g., 1.0.0+1>`
